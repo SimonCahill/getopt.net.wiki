@@ -1,0 +1,19 @@
+# FAQs
+
+ - Does this library work with VB.Net?
+
+> Yes, it does!<br >
+> You can checkout the reference implementation [here!](https://github.com/SimonCahill/getopt.net/tree/35ac77914eff068edf3ebc2ef4cf67671258b630/getopt.net.reference.vb)
+
+ - Is there a reference implementation?
+
+> Yes, [here!](https://github.com/SimonCahill/getopt.net/tree/35ac77914eff068edf3ebc2ef4cf67671258b630/getopt.net.reference.cs)
+
+ - Can I use getopt.net in my commercial application?
+
+> Yes, in accordance with the BSD 3-clause license, you may use getopt.net in your commercial application.
+
+ - Is this library cross platform?
+
+> Yes, getopt.net has no internal dependencies, other than .net. It runs flawlessly on Windows, macOS and Linux.
+> The tests here in the GitHub Workflows run on Ubuntu.
