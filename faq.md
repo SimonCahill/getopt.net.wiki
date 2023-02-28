@@ -16,4 +16,4 @@
  - Is this library cross platform?
 
 > Yes, getopt.net has no internal dependencies, other than .net. It runs flawlessly on Windows, macOS and Linux.
-> The tests run here in the GitHub Workflows run on Ubuntu.
+> The tests here in the GitHub Workflows run on Ubuntu.
