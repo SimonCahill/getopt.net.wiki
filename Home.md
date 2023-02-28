@@ -202,9 +202,9 @@ Not setting the `ShortOpts` property is equivalent to calling `getopt_long_only(
 ```csharp
 var getopt = new GetOpt {
     Options = new[] {
-        new Option { Name = "aoption", ArgumentType = ArgumentType.None, Flag = IntPtr.Zero, Value = 'a' },
-        new Option { Name = "boption", ArgumentType = ArgumentType.Required, Flag = IntPtr.Zero, Value = 'b' },
-        new Option { Name = "coption", ArgumentType = ArgumentType.Optional, Flag = IntPtr.Zero, Value = 'c' }
+        new Option { Name = "aoption", ArgumentType = ArgumentType.None, Value = 'a' },
+        new Option { Name = "boption", ArgumentType = ArgumentType.Required, Value = 'b' },
+        new Option { Name = "coption", ArgumentType = ArgumentType.Optional, Value = 'c' }
     },
     AppArgs = new[] { "--aoption", "--boption=test", "--coption", "test2", "somerandomvalue" }
 };
@@ -253,10 +253,10 @@ If getopt.net encounteres a short option that isn't found in `ShortOpts`, it wil
 var getopt = new GetOpt {
     ShortOpts = "ab:c",
     Options = new[] {
-        new Option("aoption", ArgumentType.None, IntPtr.Zero, 'a'),
-        new Option("boption", ArgumentType.Required, IntPtr.Zero, 'b'),
-        new Option("coption", ArgumentType.Optional, IntPtr.Zero, 'c'),
-        new Option("doption", ArgumentType.None, IntPtr.Zero, 'd') // this was not added to ShortOpts
+        new Option("aoption", ArgumentType.None, 'a'),
+        new Option("boption", ArgumentType.Required, 'b'),
+        new Option("coption", ArgumentType.Optional, 'c'),
+        new Option("doption", ArgumentType.None, 'd') // this was not added to ShortOpts
     },
     AppArgs = new[] { "-dacbtest" }
 };

@@ -75,9 +75,9 @@ private string _filePath = ".file.txt";
 public static void Main(string[] args) {
     var getopt = new GetOpt {
         Options = new[] {
-            new Option("help",      ArgumentType.None,      IntPtr.Zero, 'h'),
-            new Option("version",   ArgumentType.None,      IntPtr.Zero, 'v'),
-            new Option("config",    ArgumentType.Required,  IntPtr.Zero, 'c')
+            new Option("help",      ArgumentType.None,     'h'),
+            new Option("version",   ArgumentType.None,     'v'),
+            new Option("config",    ArgumentType.Required, 'c')
         }
         AppArgs = args, // pass the args parameter
     };
