@@ -5,6 +5,7 @@
     * <img src="./img/directory_icon.svg" alt="dir icon" width="12" height="12" > [Installation]()
       * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Including getopt.net in your project](including-in-project)
     * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Parsing Options](parsing-options)
+    * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Parsing Options](parsing-windows-options)
   * <img src="./img/directory_icon.svg" alt="dir icon" width="12" height="12" > [Contributing]()
     * <img src="./img/bug_icon.svg" alt="file icon" width="12" height="12" > [Reporting Bugs](bug-reporting)
     * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Feature Requests](feature-requests)
