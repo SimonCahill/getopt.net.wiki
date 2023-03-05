@@ -15,3 +15,4 @@ Below, each option will be briefly described and its default value will be noted
 | `IgnoreMissingArgument`   |  `false`      | If set to `true`, getopt.net will ignoring missing required arguments and will return '?'. If set to `false`, getopt.net will throw a `ParseException`. |
 | `IgnoreInvalidOptions`    |  `true`       | If set to `true`, getopt.net will ignore any non-option values passed via `AppArgs` and will return `(char)1`. If set to `false`, getopt.net will throw a `ParseException`. |
 | `IgnoreEmptyAppArgs`      |  `true`       | If set to `true`, getopt.net will ignore if `AppArgs` is empty. If `false`, then getopt.net will throw a `ParseException`. |
+| `AllExceptionsDisabled`   | `false`       | Either enables or disables all exceptions completely. |
