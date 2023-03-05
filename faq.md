@@ -17,3 +17,9 @@
 
 > Yes, getopt.net has no internal dependencies, other than .net. It runs flawlessly on Windows, macOS and Linux.
 > The tests here in the GitHub Workflows run on Ubuntu.
+
+ - Can I disable all exceptions for a true-`getopt`-like feeling?
+
+ > Beginning with v0.5.1 yes, you can set `AllExceptionsDisabled = true` and this will disable all exceptions thrown by GetOpt.<br >
+ > The same goes for enabling all exceptions. If you want exceptions to be thrown with each error, set `AllExceptionsDisabled = false`.<br >
+ > For more control, please use the `IgnoreXXX` properties in the GetOpt class.
