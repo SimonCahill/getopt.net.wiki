@@ -23,3 +23,9 @@
  > Beginning with v0.5.1 yes, you can set `AllExceptionsDisabled = true` and this will disable all exceptions thrown by GetOpt.<br >
  > The same goes for enabling all exceptions. If you want exceptions to be thrown with each error, set `AllExceptionsDisabled = false`.<br >
  > For more control, please use the `IgnoreXXX` properties in the GetOpt class.
+
+ - Does getopt.net support Powershell-style arguments?
+
+ > Beginning with v0.7.0 yes!
+ > Powershell-style arguments are an addition which can be optionally enabled.
+ > Using Powershell-style arguments does not impact detection of short options!
