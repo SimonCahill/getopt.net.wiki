@@ -1,4 +1,4 @@
-getopt.net provides all the means for parsing your user's command-line arguments.
+getopt.net provides all the means for parsing your user's command-line options.
 
 Below are some real-world examples.
 For more information and options, please check [the Home page](home)
