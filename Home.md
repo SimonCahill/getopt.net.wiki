@@ -3,6 +3,12 @@
 Parsing command-line arguments is a critical portion of most applications.<br >
 From overriding default values to completely modifiying the application's behaviour, command-line arguments are a powerful tool.
 
+# Main commands and subcommands
+
+As of version 1.1.0, getopt.net supports optional Git-style command structures such as `myapp config --create`. Main commands have their own standard getopt short and long options, generated help listings, culture-independent case matching and spelling suggestions.
+
+See [Main Commands and Subcommands](main-commands-and-subcommands) for configuration, dispatch, exception and help-generation examples.
+
 # Support for GNU Extensions
 getopt.net supports both the POSIX-like implementation and also the GNU-extensions for getopt.
 

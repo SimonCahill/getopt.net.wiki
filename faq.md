@@ -29,3 +29,11 @@
  > Beginning with v0.7.0 yes!
  > Powershell-style arguments are an addition which can be optionally enabled.
  > Using Powershell-style arguments does not impact detection of short options!
+
+ - Can I build a Git-style command-line interface?
+
+ > Beginning with v1.1.0, yes. Add `MainCommand` instances to `GetOpt.Commands`; each main command can define its own `ShortOpts` and `Options`. See [Main Commands and Subcommands](main-commands-and-subcommands).
+
+ - Can getopt.net suggest a command when a user makes a typo?
+
+ > Yes. With `IgnoreInvalidOptions = false`, a plausible typo raises `CommandMisspeltException` with a read-only `PossibleCommands` list. An unrelated command raises `CommandNotFoundException`. Set `CaseInsensitiveMatching = true` if command and long-option casing should be ignored.

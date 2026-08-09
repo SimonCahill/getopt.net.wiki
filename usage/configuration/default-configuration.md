@@ -16,3 +16,7 @@ Below, each option will be briefly described and its default value will be noted
 | `IgnoreInvalidOptions`    |  `true`       | If set to `true`, getopt.net will ignore any non-option values passed via `AppArgs` and will return `(char)1`. If set to `false`, getopt.net will throw a `ParseException`. |
 | `IgnoreEmptyAppArgs`      |  `true`       | If set to `true`, getopt.net will ignore if `AppArgs` is empty. If `false`, then getopt.net will throw a `ParseException`. |
 | `AllExceptionsDisabled`   | `false`       | Either enables or disables all exceptions completely. |
+| `Commands`                | Empty array   | Defines optional main commands and the getopt-style options belonging to each command. |
+| `CaseInsensitiveMatching` | `false`       | Enables culture-independent, case-insensitive matching for command and long-option names. Short options remain case-sensitive. |
+
+`SelectedCommand` is a read-only runtime property. It is `null` until `GetNextOpt` consumes a configured main command, then identifies the active command while its options are parsed. See [Main Commands and Subcommands](main-commands-and-subcommands) for complete examples.
