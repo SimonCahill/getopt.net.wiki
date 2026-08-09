@@ -7,11 +7,15 @@
     * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Parsing Options](parsing-options)
     * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Main Commands and Subcommands](main-commands-and-subcommands)
     * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Parsing Windows Options](parsing-windows-options)
+    * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Parsing Powershell Options](parsing-powershell-options)
+    * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Parsing Paramfiles](parsing-paramfiles)
   * <img src="./img/directory_icon.svg" alt="dir icon" width="12" height="12" > [Contributing]()
     * <img src="./img/bug_icon.svg" alt="file icon" width="12" height="12" > [Reporting Bugs](bug-reporting)
     * <img src="./img/file_icon.svg" alt="file icon" width="12" height="12" > [Feature Requests](feature-requests)
   * <img src="./img/map_icon.svg" alt="file icon" width="12" height="12" > [Roadmap](roadmap)
   * <img src="./img/faq_icon.svg" alt="faq icon" width="12" height="12" > [FAQ](faq)
+
+_If no icons are shown, please reload the page._
 
 _All icons procured from https://www.iconfinder.com/iconsets/essentials-pack_
 

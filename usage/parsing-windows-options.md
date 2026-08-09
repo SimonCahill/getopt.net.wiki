@@ -1,4 +1,4 @@
-Since version v0.5.0, getopt.net supports using Windows conventions for arguments.
+Since version v0.5.0, getopt.net supports using Windows conventions for options.
 
 Enabling support for Windows conventions (while **not** enabled by default), does **not** disable support for GNU/POSIX conventions!
 
